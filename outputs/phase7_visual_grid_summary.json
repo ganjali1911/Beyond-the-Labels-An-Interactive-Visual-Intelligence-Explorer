@@ -1,0 +1,43 @@
+{
+  "random_seed": 42,
+  "grid_shape": [
+    10,
+    10
+  ],
+  "query_image_id": "EUROSAT_18589",
+  "query_category": "Residential",
+  "smoothness_metrics": [
+    {
+      "arrangement": "original",
+      "mean_adjacent_cosine": 0.4577,
+      "same_category_neighbor_pct": 50.0,
+      "num_adjacent_pairs": 180
+    },
+    {
+      "arrangement": "random",
+      "mean_adjacent_cosine": 0.3381,
+      "same_category_neighbor_pct": 6.67,
+      "num_adjacent_pairs": 180
+    },
+    {
+      "arrangement": "similarity_nn",
+      "mean_adjacent_cosine": 0.5115,
+      "same_category_neighbor_pct": 33.33,
+      "num_adjacent_pairs": 180
+    },
+    {
+      "arrangement": "similarity_2d",
+      "mean_adjacent_cosine": 0.5643,
+      "same_category_neighbor_pct": 55.0,
+      "num_adjacent_pairs": 180
+    },
+    {
+      "arrangement": "similarity_2d_pca",
+      "mean_adjacent_cosine": 0.5369,
+      "same_category_neighbor_pct": 32.78,
+      "num_adjacent_pairs": 180
+    }
+  ],
+  "top10_in_grid_same_category": 2,
+  "top10_in_grid_cross_category": 8
+}

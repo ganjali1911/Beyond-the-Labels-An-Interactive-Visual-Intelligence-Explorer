@@ -1,0 +1,11 @@
+cluster,size,share_pct,dominant_category,purity_pct,top_3_composition
+0,3001,11.11,Forest,89.0,"Forest (89.0%), SeaLake (5.9%), HerbaceousVegetation (2.5%)"
+1,2772,10.27,PermanentCrop,53.5,"PermanentCrop (53.5%), Highway (18.8%), Pasture (16.3%)"
+2,3182,11.79,AnnualCrop,84.9,"AnnualCrop (84.9%), Highway (6.1%), PermanentCrop (4.5%)"
+3,2127,7.88,HerbaceousVegetation,60.8,"HerbaceousVegetation (60.8%), PermanentCrop (24.4%), Residential (6.8%)"
+4,2434,9.01,Residential,94.2,"Residential (94.2%), Industrial (1.7%), Highway (1.4%)"
+5,1648,6.1,SeaLake,99.1,"SeaLake (99.1%), HerbaceousVegetation (0.9%), Forest (0.0%)"
+6,2172,8.04,HerbaceousVegetation,72.2,"HerbaceousVegetation (72.2%), Forest (11.4%), Pasture (4.9%)"
+7,5125,18.98,River,37.4,"River (37.4%), Highway (25.3%), Pasture (25.0%)"
+8,3552,13.16,Industrial,66.8,"Industrial (66.8%), Residential (9.7%), Highway (9.0%)"
+9,987,3.66,SeaLake,96.9,"SeaLake (96.9%), Forest (1.5%), AnnualCrop (1.1%)"

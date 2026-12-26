@@ -1,0 +1,122 @@
+{
+  "total_images_analysed": 27000,
+  "random_seed": 42,
+  "feature_cols_used_for_diversity": [
+    "mean_r",
+    "mean_g",
+    "mean_b",
+    "std_r",
+    "std_g",
+    "std_b",
+    "brightness_mean",
+    "contrast_rms",
+    "mean_s",
+    "mean_v"
+  ],
+  "closest_pairs_centroid_dist": [
+    {
+      "pair": "Forest  \u2194  SeaLake",
+      "centroid_dist": 0.851,
+      "rgb_hist_cosine": 0.7771
+    },
+    {
+      "pair": "Highway  \u2194  Residential",
+      "centroid_dist": 0.895,
+      "rgb_hist_cosine": 0.8955
+    },
+    {
+      "pair": "AnnualCrop  \u2194  PermanentCrop",
+      "centroid_dist": 0.902,
+      "rgb_hist_cosine": 0.9725
+    },
+    {
+      "pair": "PermanentCrop  \u2194  Residential",
+      "centroid_dist": 0.978,
+      "rgb_hist_cosine": 0.9509
+    },
+    {
+      "pair": "HerbaceousVegetation  \u2194  Residential",
+      "centroid_dist": 0.995,
+      "rgb_hist_cosine": 0.9736
+    }
+  ],
+  "closest_pairs_rgb_hist_cos": [
+    {
+      "pair": "HerbaceousVegetation  \u2194  Residential",
+      "centroid_dist": 0.995,
+      "rgb_hist_cosine": 0.9736
+    },
+    {
+      "pair": "AnnualCrop  \u2194  PermanentCrop",
+      "centroid_dist": 0.902,
+      "rgb_hist_cosine": 0.9725
+    },
+    {
+      "pair": "Highway  \u2194  River",
+      "centroid_dist": 1.107,
+      "rgb_hist_cosine": 0.9679
+    },
+    {
+      "pair": "Industrial  \u2194  PermanentCrop",
+      "centroid_dist": 3.297,
+      "rgb_hist_cosine": 0.9528
+    },
+    {
+      "pair": "AnnualCrop  \u2194  Industrial",
+      "centroid_dist": 2.973,
+      "rgb_hist_cosine": 0.952
+    }
+  ],
+  "most_diverse_categories": [
+    {
+      "category": "AnnualCrop",
+      "mean_dist_to_centroid": 2.425,
+      "median_dist_to_centroid": 2.27,
+      "p90_dist_to_centroid": 4.003,
+      "std_brightness": 28.25,
+      "std_contrast": 10.6
+    },
+    {
+      "category": "PermanentCrop",
+      "mean_dist_to_centroid": 2.042,
+      "median_dist_to_centroid": 1.824,
+      "p90_dist_to_centroid": 3.58,
+      "std_brightness": 27.02,
+      "std_contrast": 8.0
+    },
+    {
+      "category": "HerbaceousVegetation",
+      "mean_dist_to_centroid": 2.016,
+      "median_dist_to_centroid": 1.782,
+      "p90_dist_to_centroid": 3.443,
+      "std_brightness": 24.93,
+      "std_contrast": 8.66
+    }
+  ],
+  "least_diverse_categories": [
+    {
+      "category": "River",
+      "mean_dist_to_centroid": 1.558,
+      "median_dist_to_centroid": 1.376,
+      "p90_dist_to_centroid": 2.619,
+      "std_brightness": 14.87,
+      "std_contrast": 8.55
+    },
+    {
+      "category": "Pasture",
+      "mean_dist_to_centroid": 1.251,
+      "median_dist_to_centroid": 1.076,
+      "p90_dist_to_centroid": 2.194,
+      "std_brightness": 11.13,
+      "std_contrast": 3.51
+    },
+    {
+      "category": "Forest",
+      "mean_dist_to_centroid": 0.585,
+      "median_dist_to_centroid": 0.497,
+      "p90_dist_to_centroid": 1.018,
+      "std_brightness": 6.98,
+      "std_contrast": 1.49
+    }
+  ]
+}

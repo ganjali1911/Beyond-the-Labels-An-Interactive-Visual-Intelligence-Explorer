@@ -1,0 +1,6 @@
+arrangement,mean_adjacent_cosine,same_category_neighbor_pct,num_adjacent_pairs
+original,0.4577,50.0,180
+random,0.3381,6.67,180
+similarity_nn,0.5115,33.33,180
+similarity_2d,0.5643,55.0,180
+similarity_2d_pca,0.5369,32.78,180

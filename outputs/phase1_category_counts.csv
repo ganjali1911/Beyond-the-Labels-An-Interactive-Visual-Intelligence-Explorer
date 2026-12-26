@@ -1,0 +1,11 @@
+category,total_images,valid_images,corrupted_images,byte_duplicates,pixel_duplicates,avg_file_size_kb,min_file_size_kb,max_file_size_kb,share_pct
+AnnualCrop,3000,3000,0,0,0,3.19,1.88,4.28,11.11
+Forest,3000,3000,0,0,0,2.56,1.74,3.66,11.11
+HerbaceousVegetation,3000,3000,0,0,0,3.45,2.25,4.9,11.11
+Highway,2500,2500,0,0,0,3.69,2.45,4.84,9.26
+Industrial,2500,2500,0,0,0,4.47,3.66,4.98,9.26
+Pasture,2000,2000,0,0,0,3.02,1.92,3.93,7.41
+PermanentCrop,2500,2500,0,0,0,3.87,2.7,4.79,9.26
+Residential,3000,3000,0,0,0,4.27,3.18,5.11,11.11
+River,2500,2500,0,0,0,3.31,2.21,4.54,9.26
+SeaLake,3000,3000,0,0,0,1.63,0.96,3.07,11.11

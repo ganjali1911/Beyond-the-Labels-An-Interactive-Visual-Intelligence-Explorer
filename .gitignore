@@ -1,0 +1,39 @@
+# Original dataset (do not commit raw EuroSAT images to GitHub unless redistribution permits)
+EuroSAT_RGB_data/
+data/original/
+
+# Large binary feature arrays & temp caches (regenerate via notebooks/04_feature_extraction.ipynb)
+data/processed/*.npy
+data/processed/_resnet_chunks/
+data/processed/_phase4_timing.json
+.cache/
+
+# Local environment files, secrets & credentials
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+credentials*.json
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary & log files
+*.tmp
+*.log
+*.bak
+
+# Jupyter checkpoints & IDE files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

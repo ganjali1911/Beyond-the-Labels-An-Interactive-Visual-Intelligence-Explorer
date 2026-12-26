@@ -1,0 +1,134 @@
+{
+  "color_histogram": {
+    "library": "OpenCV (cv2.calcHist)",
+    "color_space": "HSV",
+    "bins": {
+      "H": 32,
+      "S": 32,
+      "V": 32
+    },
+    "ranges": {
+      "H": [
+        0,
+        180
+      ],
+      "S": [
+        0,
+        256
+      ],
+      "V": [
+        0,
+        256
+      ]
+    },
+    "normalization": "Per-channel L1 (sum=1), concatenated [H,S,V], then L2-normalized",
+    "dim": 96,
+    "dtype": "float32",
+    "output_file": "data/processed/color_histograms.npy"
+  },
+  "hog": {
+    "library": "scikit-image (skimage.feature.hog)",
+    "input": "64x64 grayscale float32 [0,1]",
+    "parameters": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        8,
+        8
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys",
+      "transform_sqrt": false
+    },
+    "dim": 1764,
+    "dtype": "float32",
+    "output_file": "data/processed/hog_features.npy"
+  },
+  "resnet50": {
+    "library": "PyTorch / torchvision",
+    "architecture": "resnet50",
+    "weights": "IMAGENET1K_V2",
+    "head": "model.fc = nn.Identity() (2,048-D global avg pool embedding)",
+    "input": "224x224 RGB CHW float32 ImageNet-normalized",
+    "dim": 2048,
+    "dtype": "float32",
+    "output_file": "data/processed/resnet50_embeddings.npy"
+  },
+  "random_seed": 42,
+  "device_used": "cpu",
+  "resnet50_batch_size": 32,
+  "resnet50_chunk_size": 2700,
+  "image_ids_file": "data/processed/feature_image_ids.npy",
+  "metadata_file": "data/processed/metadata.csv",
+  "timing_seconds": {
+    "color_histogram_compute": 2.6,
+    "hog_compute": 26.1,
+    "resnet50_total_with_io": 1859.83
+  },
+  "validation": {
+    "color_histogram": {
+      "file": "data/processed/color_histograms.npy",
+      "shape": [
+        27000,
+        96
+      ],
+      "dtype": "float32",
+      "disk_mb": 9.89,
+      "nan_count": 0,
+      "inf_count": 0,
+      "zero_rows": 0,
+      "sparsity_zero_pct": 53.95,
+      "norm_min": 1.0,
+      "norm_mean": 1.0,
+      "norm_max": 1.0,
+      "val_min": 0.0,
+      "val_max": 0.886
+    },
+    "hog": {
+      "file": "data/processed/hog_features.npy",
+      "shape": [
+        27000,
+        1764
+      ],
+      "dtype": "float32",
+      "disk_mb": 181.69,
+      "nan_count": 0,
+      "inf_count": 0,
+      "zero_rows": 0,
+      "sparsity_zero_pct": 4.72,
+      "norm_min": 7.0,
+      "norm_mean": 7.0,
+      "norm_max": 7.0,
+      "val_min": 0.0,
+      "val_max": 0.9828
+    },
+    "resnet50": {
+      "file": "data/processed/resnet50_embeddings.npy",
+      "shape": [
+        27000,
+        2048
+      ],
+      "dtype": "float32",
+      "disk_mb": 210.94,
+      "nan_count": 0,
+      "inf_count": 0,
+      "zero_rows": 0,
+      "sparsity_zero_pct": 49.89,
+      "norm_min": 7.6317,
+      "norm_mean": 13.806,
+      "norm_max": 20.7141,
+      "val_min": 0.0,
+      "val_max": 16.2448
+    }
+  },
+  "library_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "opencv": "5.1.0",
+    "scikit_image": "0.26.0",
+    "torch": "2.16.0+cpu",
+    "torchvision": "0.29.2+cpu"
+  }
+}

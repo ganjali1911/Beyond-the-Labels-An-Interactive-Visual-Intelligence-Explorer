@@ -1,0 +1,121 @@
+{
+  "random_seed": 42,
+  "category_matrix_samples_per_class": 200,
+  "full_gallery_benchmark_queries": 1000,
+  "benchmark_summary": [
+    {
+      "method": "HSV Colour Histogram (96-D)",
+      "top1_same_pct": 79.2,
+      "top1_cross_pct": 20.8,
+      "top10_same_pct": 71.29,
+      "top10_cross_pct": 28.71,
+      "mean_top1_cosine": 0.9748,
+      "elapsed_s": 0.24
+    },
+    {
+      "method": "HOG (1,764-D)",
+      "top1_same_pct": 40.5,
+      "top1_cross_pct": 59.5,
+      "top10_same_pct": 35.2,
+      "top10_cross_pct": 64.8,
+      "mean_top1_cosine": 0.8385,
+      "elapsed_s": 0.45
+    },
+    {
+      "method": "ResNet50 (2,048-D)",
+      "top1_same_pct": 90.8,
+      "top1_cross_pct": 9.2,
+      "top10_same_pct": 87.2,
+      "top10_cross_pct": 12.8,
+      "mean_top1_cosine": 0.8235,
+      "elapsed_s": 0.48
+    }
+  ],
+  "method_agreement_jaccard": [
+    {
+      "pair": "color \u2194 hog",
+      "mean_jaccard": 0.0024,
+      "avg_shared_in_top10": 0.044
+    },
+    {
+      "pair": "color \u2194 resnet50",
+      "mean_jaccard": 0.0347,
+      "avg_shared_in_top10": 0.613
+    },
+    {
+      "pair": "hog \u2194 resnet50",
+      "mean_jaccard": 0.0039,
+      "avg_shared_in_top10": 0.072
+    }
+  ],
+  "top_cross_category_resnet50_pairs": [
+    {
+      "query_idx": 5791,
+      "query_id": "EUROSAT_05792",
+      "query_cat": "Forest",
+      "match_idx": 26737,
+      "match_id": "EUROSAT_26738",
+      "match_cat": "SeaLake",
+      "cosine": 0.9429996013641357
+    },
+    {
+      "query_idx": 16339,
+      "query_id": "EUROSAT_16340",
+      "query_cat": "PermanentCrop",
+      "match_idx": 8645,
+      "match_id": "EUROSAT_08646",
+      "match_cat": "HerbaceousVegetation",
+      "cosine": 0.918684720993042
+    },
+    {
+      "query_idx": 15276,
+      "query_id": "EUROSAT_15277",
+      "query_cat": "Pasture",
+      "match_idx": 3077,
+      "match_id": "EUROSAT_03078",
+      "match_cat": "Forest",
+      "cosine": 0.9088920950889587
+    },
+    {
+      "query_idx": 19520,
+      "query_id": "EUROSAT_19521",
+      "query_cat": "Residential",
+      "match_idx": 8849,
+      "match_id": "EUROSAT_08850",
+      "match_cat": "HerbaceousVegetation",
+      "cosine": 0.890028178691864
+    },
+    {
+      "query_idx": 19852,
+      "query_id": "EUROSAT_19853",
+      "query_cat": "Residential",
+      "match_idx": 13603,
+      "match_id": "EUROSAT_13604",
+      "match_cat": "Industrial",
+      "cosine": 0.8744938373565674
+    },
+    {
+      "query_idx": 7251,
+      "query_id": "EUROSAT_07252",
+      "query_cat": "HerbaceousVegetation",
+      "match_idx": 4356,
+      "match_id": "EUROSAT_04357",
+      "match_cat": "Forest",
+      "cosine": 0.8718006014823914
+    }
+  ],
+  "within_vs_between_means": {
+    "color": {
+      "within_mean": 0.4815,
+      "between_mean": 0.335
+    },
+    "hog": {
+      "within_mean": 0.7249,
+      "between_mean": 0.6973
+    },
+    "resnet50": {
+      "within_mean": 0.5498,
+      "between_mean": 0.3367
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "dataset_location": "EuroSAT_RGB_data",
+  "total_images": 27000,
+  "num_categories": 10,
+  "categories": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "valid_images": 27000,
+  "corrupted_images": 0,
+  "formats": {
+    "JPEG": 27000
+  },
+  "modes": {
+    "RGB": 27000
+  },
+  "channels": {
+    "3": 27000
+  },
+  "dimensions": [
+    {
+      "width": 64,
+      "height": 64,
+      "count": 27000
+    }
+  ],
+  "exact_byte_duplicates": 0,
+  "exact_pixel_duplicates": 0,
+  "total_dataset_size_mb": 87.59,
+  "random_seed": 42,
+  "id_scheme": "EUROSAT_00001..EUROSAT_N sorted by (category ASC, natural filename ASC)",
+  "environment": {
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_cores": 8,
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pillow": "13.0.0",
+    "matplotlib": "3.11.2"
+  }
+}

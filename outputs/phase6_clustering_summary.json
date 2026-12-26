@@ -1,0 +1,233 @@
+{
+  "random_seed": 42,
+  "pca_variance": {
+    "color": {
+      "pc1_pct": 20.97,
+      "pc2_pct": 11.64,
+      "pc1_pc2_total_pct": 32.61,
+      "n_components_fitted": 2,
+      "total_variance_explained_pct": 32.61
+    },
+    "hog": {
+      "pc1_pct": 7.77,
+      "pc2_pct": 5.88,
+      "pc1_pc2_total_pct": 13.65,
+      "n_components_fitted": 2,
+      "total_variance_explained_pct": 13.65
+    },
+    "resnet50": {
+      "pc1_pct": 15.69,
+      "pc2_pct": 9.16,
+      "pc1_pc2_total_pct": 24.85,
+      "n_components_fitted": 50,
+      "total_variance_explained_pct": 71.33
+    }
+  },
+  "pca_50_resnet50_cumulative_pct": 71.33,
+  "kmeans_sweep_k": [
+    5,
+    6,
+    8,
+    10,
+    12,
+    15
+  ],
+  "kmeans_sweep_inertia": [
+    7783.02,
+    7263.86,
+    6778.33,
+    6433.25,
+    6127.07,
+    5814.18
+  ],
+  "kmeans_sweep_silhouette_3k": [
+    0.1498,
+    0.1626,
+    0.1593,
+    0.1489,
+    0.1467,
+    0.1382
+  ],
+  "best_k_by_silhouette": 6,
+  "kmeans_k10_comparison": [
+    {
+      "representation": "ResNet50 (PCA-50)",
+      "k": 10,
+      "silhouette_3k": 0.1489,
+      "purity_pct": 69.96,
+      "ARI": 0.4957,
+      "NMI": 0.6074
+    },
+    {
+      "representation": "HSV Colour (96-D)",
+      "k": 10,
+      "silhouette_3k": 0.1593,
+      "purity_pct": 37.19,
+      "ARI": 0.1446,
+      "NMI": 0.2537
+    },
+    {
+      "representation": "HOG (1,764-D)",
+      "k": 10,
+      "silhouette_3k": 0.0052,
+      "purity_pct": 43.78,
+      "ARI": 0.2683,
+      "NMI": 0.3534
+    }
+  ],
+  "umap_sample_size": 5000,
+  "umap_params": {
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "metric": "euclidean",
+    "input": "ResNet50 PCA-50"
+  },
+  "umap_elapsed_s": 106.97,
+  "hierarchical_sample_size": 1000,
+  "hierarchical_ward_k10": {
+    "silhouette": 0.1349,
+    "purity_pct": 72.7,
+    "ARI": 0.5428,
+    "NMI": 0.6585
+  },
+  "cluster_summary": [
+    {
+      "cluster": 0,
+      "size": 3001,
+      "share_pct": 11.11,
+      "dominant_category": "Forest",
+      "purity_pct": 89.0,
+      "top_3_composition": "Forest (89.0%), SeaLake (5.9%), HerbaceousVegetation (2.5%)"
+    },
+    {
+      "cluster": 1,
+      "size": 2772,
+      "share_pct": 10.27,
+      "dominant_category": "PermanentCrop",
+      "purity_pct": 53.5,
+      "top_3_composition": "PermanentCrop (53.5%), Highway (18.8%), Pasture (16.3%)"
+    },
+    {
+      "cluster": 2,
+      "size": 3182,
+      "share_pct": 11.79,
+      "dominant_category": "AnnualCrop",
+      "purity_pct": 84.9,
+      "top_3_composition": "AnnualCrop (84.9%), Highway (6.1%), PermanentCrop (4.5%)"
+    },
+    {
+      "cluster": 3,
+      "size": 2127,
+      "share_pct": 7.88,
+      "dominant_category": "HerbaceousVegetation",
+      "purity_pct": 60.8,
+      "top_3_composition": "HerbaceousVegetation (60.8%), PermanentCrop (24.4%), Residential (6.8%)"
+    },
+    {
+      "cluster": 4,
+      "size": 2434,
+      "share_pct": 9.01,
+      "dominant_category": "Residential",
+      "purity_pct": 94.2,
+      "top_3_composition": "Residential (94.2%), Industrial (1.7%), Highway (1.4%)"
+    },
+    {
+      "cluster": 5,
+      "size": 1648,
+      "share_pct": 6.1,
+      "dominant_category": "SeaLake",
+      "purity_pct": 99.1,
+      "top_3_composition": "SeaLake (99.1%), HerbaceousVegetation (0.9%), Forest (0.0%)"
+    },
+    {
+      "cluster": 6,
+      "size": 2172,
+      "share_pct": 8.04,
+      "dominant_category": "HerbaceousVegetation",
+      "purity_pct": 72.2,
+      "top_3_composition": "HerbaceousVegetation (72.2%), Forest (11.4%), Pasture (4.9%)"
+    },
+    {
+      "cluster": 7,
+      "size": 5125,
+      "share_pct": 18.98,
+      "dominant_category": "River",
+      "purity_pct": 37.4,
+      "top_3_composition": "River (37.4%), Highway (25.3%), Pasture (25.0%)"
+    },
+    {
+      "cluster": 8,
+      "size": 3552,
+      "share_pct": 13.16,
+      "dominant_category": "Industrial",
+      "purity_pct": 66.8,
+      "top_3_composition": "Industrial (66.8%), Residential (9.7%), Highway (9.0%)"
+    },
+    {
+      "cluster": 9,
+      "size": 987,
+      "share_pct": 3.66,
+      "dominant_category": "SeaLake",
+      "purity_pct": 96.9,
+      "top_3_composition": "SeaLake (96.9%), Forest (1.5%), AnnualCrop (1.1%)"
+    }
+  ],
+  "top_8_outliers": [
+    {
+      "image_id": "EUROSAT_24625",
+      "category": "SeaLake",
+      "assigned_cluster": 0,
+      "cluster_dominant_category": "Forest",
+      "dist_to_centroid": 0.8124
+    },
+    {
+      "image_id": "EUROSAT_25160",
+      "category": "SeaLake",
+      "assigned_cluster": 0,
+      "cluster_dominant_category": "Forest",
+      "dist_to_centroid": 0.8118
+    },
+    {
+      "image_id": "EUROSAT_19796",
+      "category": "Residential",
+      "assigned_cluster": 4,
+      "cluster_dominant_category": "Residential",
+      "dist_to_centroid": 0.7725
+    },
+    {
+      "image_id": "EUROSAT_24226",
+      "category": "SeaLake",
+      "assigned_cluster": 5,
+      "cluster_dominant_category": "SeaLake",
+      "dist_to_centroid": 0.7654
+    },
+    {
+      "image_id": "EUROSAT_23432",
+      "category": "River",
+      "assigned_cluster": 7,
+      "cluster_dominant_category": "River",
+      "dist_to_centroid": 0.7615
+    },
+    {
+      "image_id": "EUROSAT_16803",
+      "category": "PermanentCrop",
+      "assigned_cluster": 2,
+      "cluster_dominant_category": "AnnualCrop",
+      "dist_to_centroid": 0.7591
+    },
+    {
+      "image_id": "EUROSAT_24406",
+      "category": "SeaLake",
+      "assigned_cluster": 7,
+      "cluster_dominant_category": "River",
+      "dist_to_centroid": 0.7569
+    },
+    {
+      "image_id": "EUROSAT_21775",
+      "category": "River",
+      "assigned_cluster": 3,
+      "cluster_dominant_category": "HerbaceousVegetation",
+      "dist_to_centroid": 0.7524
+    }
+  ]
+}

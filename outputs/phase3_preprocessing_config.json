@@ -1,0 +1,95 @@
+{
+  "gallery_rgb": {
+    "size_wh": [
+      64,
+      64
+    ],
+    "dtype": "uint8",
+    "range": [
+      0,
+      255
+    ]
+  },
+  "color_histogram_hsv": {
+    "source_size_wh": [
+      64,
+      64
+    ],
+    "library": "OpenCV (cv2.COLOR_RGB2HSV)",
+    "channel_ranges": {
+      "H": [
+        0,
+        179
+      ],
+      "S": [
+        0,
+        255
+      ],
+      "V": [
+        0,
+        255
+      ]
+    }
+  },
+  "hog_grayscale": {
+    "size_wh": [
+      64,
+      64
+    ],
+    "dtype": "float32",
+    "range": [
+      0.0,
+      1.0
+    ],
+    "method": "cv2.COLOR_RGB2GRAY (0.299R + 0.587G + 0.114B)"
+  },
+  "resnet50_rgb": {
+    "size_wh": [
+      224,
+      224
+    ],
+    "interpolation": "bilinear (cv2.INTER_LINEAR)",
+    "layout": "CHW",
+    "dtype": "float32",
+    "imagenet_mean": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "imagenet_std": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ],
+    "upscaling_note": "Resizing 64x64 to 224x224 interpolates pixels for ResNet50 input compatibility; it does not add new visual information."
+  },
+  "augmentations_applied": "None (deliberately omitted to preserve true visual similarity relationships).",
+  "validation_results": {
+    "total_images": 27000,
+    "passed_images": 27000,
+    "failed_images": 0,
+    "needs_resize_64x64": 0,
+    "needs_resize_224x224": 27000,
+    "resnet50_sample_size": 500,
+    "resnet50_sample_mean_rgb": [
+      -0.6047,
+      -0.3214,
+      0.0165
+    ],
+    "resnet50_sample_std_rgb": [
+      0.3897,
+      0.2819,
+      0.2339
+    ],
+    "resnet50_prep_ms_per_image": 0.835,
+    "pillow_vs_opencv_mean_abs_diff": 0.0,
+    "metadata_file": "data/processed/metadata_preprocessed.csv",
+    "random_seed": 42
+  },
+  "library_versions": {
+    "opencv": "5.1.0",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}

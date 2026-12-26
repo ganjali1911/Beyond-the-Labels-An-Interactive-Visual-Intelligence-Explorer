@@ -1,0 +1,11 @@
+category,color,hog,resnet50
+AnnualCrop,37.6,73.3,10.2
+Forest,8.6,4.0,2.1
+HerbaceousVegetation,32.0,87.0,8.0
+Highway,62.4,73.7,29.6
+Industrial,19.5,97.0,6.1
+Pasture,23.0,99.7,10.8
+PermanentCrop,31.1,96.5,17.3
+Residential,13.4,40.4,7.0
+River,46.1,74.2,29.7
+SeaLake,13.4,2.2,7.2

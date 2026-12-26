@@ -1,0 +1,37 @@
+# Beyond the Labels – Project Dependencies
+# Updated phase by phase so package compatibility is checked before each install.
+# Python: 3.12.2 (64-bit Windows, isolated in .venv/)
+
+# --- Phase 1: Project Setup & Dataset Understanding (INSTALLED) ---
+numpy==2.5.5
+pandas==3.1.2
+pillow==13.0.0
+matplotlib==3.11.2
+jupyter==1.1.1
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0
+
+# --- Phase 2: Exploratory Data Analysis (INSTALLED) ---
+seaborn==0.13.2
+
+# --- Phase 3: Image Preprocessing (INSTALLED) ---
+opencv-python==5.1.0.95
+
+# --- Phase 4: Feature Extraction (INSTALLED) ---
+scikit-image==0.26.0
+# Installed from CPU-only PyTorch wheel index (https://download.pytorch.org/whl/cpu):
+torch==2.16.0+cpu
+torchvision==0.29.2+cpu
+
+# --- Phase 6: Clustering & Pattern Discovery (INSTALLED) ---
+scipy==1.18.1
+scikit-learn==1.10.0
+umap-learn==0.6.1
+
+# --- Phase 8: Interactive Applications (INSTALLED) ---
+gradio==6.34.0
+streamlit==1.69.0
+
+# --- Documentation Generation (OPTIONAL, INSTALLED) ---
+python-docx==1.2.0

@@ -1,0 +1,6 @@
+arrangement,adj_cos_resnet50,adj_cos_color,adj_cos_hog,same_label_neighbors_pct
+Original / Raster,0.4577,0.3939,0.7178,50.0
+Random (seed=42),0.3381,0.3139,0.6962,6.67
+Similarity NN Chain,0.5115,0.4239,0.715,33.33
+Similarity UMAP-2D,0.5643,0.4714,0.7195,55.0
+Similarity PCA-2D,0.5369,0.44,0.7157,32.78
