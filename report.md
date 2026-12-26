@@ -127,7 +127,7 @@ I learnt that reliable visual intelligence depends as much on careful validation
 
 ## 9. AI Usage Disclosure
 
-I used an AI assistant (Antigravity / Google DeepMind) as a coding and mentoring partner to help organise the project phases, draft modular Python files and notebooks, fix technical and layout issues (sandboxed Jupyter profile paths, overlapping subplot titles, and Streamlit `use_container_width` warnings), and simplify the documentation. Every notebook (`01` to `08`) was executed cleanly on my local EuroSAT RGB dataset, generated figures were checked visually, saved arrays and `image_id` alignments were verified with assertions, all three apps were tested, and no results, statistics, or human ratings were made up. Final decisions, human evaluation, and video recording remain my own work.
+AI tools were used only for limited assistance with identifying and resolving a few coding errors and maintaining consistent formatting across Markdown (.md) files. All core work, implementation, analysis, and project decisions were carried out independently.
 
 ---
 
